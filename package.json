@@ -1,0 +1,22 @@
+{
+  "name": "@benjifs/gitlab-store",
+  "version": "0.2.0",
+  "description": "Interact with a GitLab repository using the API",
+  "main": "index.js",
+  "keywords": [
+    "indieweb",
+    "micropub",
+    "gitlab"
+  ],
+  "author": "Benji Encalada Mora (https://benji.dog)",
+  "homepage": "https://github.com/benjifs/gitlab-store#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benjifs/gitlab-store.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benjifs/gitlab-store/issues"
+  },
+  "license": "MIT",
+  "type": "module"
+}
